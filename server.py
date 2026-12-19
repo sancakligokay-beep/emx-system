@@ -61,62 +61,6 @@ QUESTIONS = [
         "a": 0,
         "e": "Ekran, yazıları, resimleri ve videoları gösterir."
     },
-    {
-        "q": "Kablosuz fare kullanmanın kolaylığı nedir?",
-        "o": [
-            "Kabloya ihtiyaç duymaması",
-            "Ekranı büyütmesi",
-            "Bilgisayarı şarj etmesi",
-            "Yazıcı gibi çıktı vermesi"
-        ],
-        "a": 0,
-        "e": "Kablosuz fare, bilgisayara kablo bağlamadan kullanılabilir."
-    },
-    {
-        "q": "Bir bilgisayarın pilinin olması ne işe yarar?",
-        "o": [
-            "Prizden uzakta kullanılabilmesini sağlar",
-            "Ekranı temizler",
-            "İnterneti hızlandırır",
-            "Klavye tuşlarını değiştirir"
-        ],
-        "a": 0,
-        "e": "Pil, bilgisayarın bir süre priz olmadan çalışmasını sağlar."
-    },
-    {
-        "q": "Dokunmatik ekran nasıl kullanılır?",
-        "o": [
-            "Ekrana dokunarak",
-            "Sadece uzaktan seslenerek",
-            "Bilgisayarı sallayarak",
-            "Fişi çekerek"
-        ],
-        "a": 0,
-        "e": "Dokunmatik ekranda parmağımızla seçim yapabiliriz."
-    },
-    {
-        "q": "Modüler bilgisayarda bazı parçalar için hangi kolaylık vardır?",
-        "o": [
-            "Kolayca değiştirilebilmeleri",
-            "Hiç kullanılamamaları",
-            "Her zaman yapıştırılmaları",
-            "Sadece süs olmaları"
-        ],
-        "a": 0,
-        "e": "Modüler tasarım, bazı parçaların gerektiğinde değiştirilmesini kolaylaştırır."
-    },
-    {
-        "q": "Bilgisayarları daha hafif yapmak için hangisi tercih edilebilir?",
-        "o": [
-            "Hafif malzemeler kullanmak",
-            "Daha fazla ağırlık eklemek",
-            "Kasayı gereksiz kalınlaştırmak",
-            "İçine taş koymak"
-        ],
-        "a": 0,
-        "e": "Hafif malzemeler bilgisayarın taşınmasını kolaylaştırabilir."
-    }
-]
 
 PAGE = """
 <!DOCTYPE html>
@@ -170,7 +114,7 @@ button {
 
     <section id="start">
         <h2>Hazır mısın?</h2>
-        <p>Toplam 10 kolay soru var. Her soruda doğru seçeneği işaretle!</p>
+        <p>Toplam 5 kolay soru var. Her soruda doğru seçeneği işaretle!</p>
         <button id="startButton" onclick="startQuiz()">🚀 Yarışmaya başla</button>
     </section>
 
@@ -217,8 +161,8 @@ async function startQuiz() {
 function showQuestion() {
     answered = false;
     const q = questions[index];
-    document.getElementById('counter').textContent = `Soru ${index + 1} / 10`;
-    document.getElementById('bar').style.width = `${(index / 10) * 100}%`;
+    document.getElementById('counter').textContent = `Soru ${index + 1} / 5`;
+    document.getElementById('bar').style.width = `${(index / 5) * 100}%`;
     document.getElementById('question').textContent = q.q;
     document.getElementById('feedback').textContent = '';
     document.getElementById('next').style.display = 'none';
@@ -270,9 +214,9 @@ function nextQuestion() {
     if (index >= questions.length) {
         document.getElementById('quiz').style.display = 'none';
         document.getElementById('finish').style.display = 'block';
-        document.getElementById('score').textContent = `${score} / 10`;
+        document.getElementById('score').textContent = `${score} / 5`;
         document.getElementById('message').textContent =
-            score === 10 ? 'Mükemmel! Beş sorunun tamamını bildin!' : 'Güzel çalışma! Yeni bilgiler öğrenmeye devam!';
+            score === 5 ? 'Mükemmel! Beş sorunun tamamını bildin!' : 'Güzel çalışma! Yeni bilgiler öğrenmeye devam!';
         return;
     }
     showQuestion();
