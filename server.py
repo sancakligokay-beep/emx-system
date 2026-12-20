@@ -7,34 +7,34 @@ app.secret_key = os.environ.get("SECRET_KEY", "gokaysunum-secret-2026")
 
 QUESTIONS = [
     {
-        "q": "CPU ne işe yarar?",
-        "o": ["Komutları işler", "Dosyaları kalıcı saklar", "Görüntüyü ekrana verir", "Bilgisayara elektrik sağlar"],
+        "q": "Katlanabilir ekranlı bilgisayarın yenilikçi özelliği nedir?",
+        "o": ["Ekranının katlanabilmesi", "Sadece tek renk göstermesi", "İnternetsiz çalışması", "Klavyesinin hiç olmaması"],
         "a": 0,
-        "e": "CPU, bilgisayarın komutları işleyen temel işlemcisidir."
+        "e": "Katlanabilir ekran, bilgisayarın daha farklı şekillerde kullanılmasını sağlar."
     },
     {
-        "q": "RAM nasıl bir bellektir?",
-        "o": ["Kalıcı", "Geçici", "Optik", "Manyetik"],
-        "a": 1,
-        "e": "RAM, bilgisayar çalışırken kullanılan geçici bellektir."
+        "q": "İnce ve hafif dizüstü bilgisayarların en önemli kolaylığı nedir?",
+        "o": ["Kolay taşınabilmeleri", "Daha ağır olmaları", "Sadece evde kullanılmaları", "Ekranlarının bulunmaması"],
+        "a": 0,
+        "e": "İnce ve hafif tasarım, bilgisayarı farklı yerlere götürmeyi kolaylaştırır."
     },
     {
-        "q": "Anakartın görevi nedir?",
-        "o": ["Parçaları birbirine bağlamak", "Bilgisayarı soğutmak", "Dosyaları yazdırmak", "Ses üretmek"],
+        "q": "Bilgisayarın komutları işleyen temel parçası hangisidir?",
+        "o": ["CPU", "Klavye", "Ekran", "Hoparlör"],
         "a": 0,
-        "e": "Anakart, bilgisayarın temel parçalarının birbiriyle iletişim kurmasını sağlar."
+        "e": "CPU, bilgisayarın komutları işlemesini sağlar."
     },
     {
-        "q": "GPU ne işe yarar?",
-        "o": ["Grafikleri işler", "İnterneti dağıtır", "Dosyaları saklar", "Bilgisayarı açar"],
+        "q": "Dokunmatik ekranlı bilgisayarın yeniliği nedir?",
+        "o": ["Ekrana dokunarak kontrol edilebilmesi", "Yalnızca fareyle çalışması", "Hiç görüntü göstermemesi", "Elektrik kullanmaması"],
         "a": 0,
-        "e": "GPU, görüntü ve grafik işlemlerini gerçekleştirir."
+        "e": "Dokunmatik ekran, parmakla dokunarak seçim yapmayı ve kontrolü sağlar."
     },
     {
-        "q": "SSD ne için kullanılır?",
-        "o": ["Verileri depolamak", "Ses seviyesini artırmak", "Ekranı aydınlatmak", "İnternet bağlantısı kurmak"],
+        "q": "İki ekranlı bilgisayarlar ne gibi bir kolaylık sağlayabilir?",
+        "o": ["Aynı anda iki farklı işi görmeyi kolaylaştırabilir", "Bilgisayarı tamamen elektriksiz çalıştırır", "İnterneti her yerde ücretsiz yapar", "Dosyaları otomatik olarak yazdırır"],
         "a": 0,
-        "e": "SSD, dosyaları ve programları kalıcı olarak depolar."
+        "e": "İki ekran, örneğin bir ekranda ders notlarına bakarken diğerinde çalışmayı kolaylaştırabilir."
     }
 ]
 
@@ -86,11 +86,11 @@ button {
 <body>
 <div class="panel">
     <h1>💻 Gökay Sunum Asistanı</h1>
-    <p class="subtitle">Temel bilgisayar donanımı bilgi yarışması</p>
+    <p class="subtitle">Bilgisayar inovasyonları ve temel parçalar bilgi yarışması</p>
 
     <section id="start">
         <h2>Hazır mısın?</h2>
-        <p>Toplam 5 kolay soru var. Her soruda doğru seçeneği işaretle!</p>
+        <p>Bilgisayar yenilikleri hakkında 5 kolay soru! Aralarda bilgisayar parçaları da var.</p>
         <button id="startButton" onclick="startQuiz()">🚀 Yarışmaya başla</button>
     </section>
 
