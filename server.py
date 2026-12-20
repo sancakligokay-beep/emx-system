@@ -7,60 +7,36 @@ app.secret_key = os.environ.get("SECRET_KEY", "gokaysunum-secret-2026")
 
 QUESTIONS = [
     {
-        "q": "Bilgisayarın taşınmasını kolaylaştıran özellik hangisidir?",
-        "o": [
-            "Hafif olması",
-            "Çok ağır olması",
-            "Daha kalın olması",
-            "Sürekli prize bağlı olması"
-        ],
+        "q": "CPU ne işe yarar?",
+        "o": ["Komutları işler", "Dosyaları kalıcı saklar", "Görüntüyü ekrana verir", "Bilgisayara elektrik sağlar"],
         "a": 0,
-        "e": "Hafif bilgisayarlar çantada daha kolay taşınır."
+        "e": "CPU, bilgisayarın komutları işleyen temel işlemcisidir."
     },
     {
-        "q": "Katlanabilir ekranlı bilgisayarın önemli özelliği nedir?",
-        "o": [
-            "Ekranının katlanabilmesi",
-            "Yemek pişirmesi",
-            "Elektriksiz sonsuza kadar çalışması",
-            "Kendi kendine uçması"
-        ],
-        "a": 0,
-        "e": "Katlanabilir ekran, bilgisayarın farklı şekillerde kullanılmasını sağlar."
+        "q": "RAM nasıl bir bellektir?",
+        "o": ["Kalıcı", "Geçici", "Optik", "Manyetik"],
+        "a": 1,
+        "e": "RAM, bilgisayar çalışırken kullanılan geçici bellektir."
     },
     {
-        "q": "Dizüstü bilgisayarın en büyük kolaylıklarından biri nedir?",
-        "o": [
-            "Kolayca taşınabilmesi",
-            "Sadece masada çalışması",
-            "Hiç ekranının olmaması",
-            "Her zaman internetsiz olması"
-        ],
+        "q": "Anakartın görevi nedir?",
+        "o": ["Parçaları birbirine bağlamak", "Bilgisayarı soğutmak", "Dosyaları yazdırmak", "Ses üretmek"],
         "a": 0,
-        "e": "Dizüstü bilgisayarlar farklı yerlerde kullanılabilir."
+        "e": "Anakart, bilgisayarın temel parçalarının birbiriyle iletişim kurmasını sağlar."
     },
     {
-        "q": "Bilgisayarda yazı yazmak için en çok hangi parça kullanılır?",
-        "o": [
-            "Klavye",
-            "Hoparlör",
-            "Fare altlığı",
-            "Pil"
-        ],
+        "q": "GPU ne işe yarar?",
+        "o": ["Grafikleri işler", "İnterneti dağıtır", "Dosyaları saklar", "Bilgisayarı açar"],
         "a": 0,
-        "e": "Klavye, harfleri ve sayıları yazmamızı sağlar."
+        "e": "GPU, görüntü ve grafik işlemlerini gerçekleştirir."
     },
     {
-        "q": "Bilgisayar ekranının görevi nedir?",
-        "o": [
-            "Görüntüleri göstermek",
-            "Bilgisayarı taşımak",
-            "Elektrik üretmek",
-            "Ses kaydetmek"
-        ],
+        "q": "SSD ne için kullanılır?",
+        "o": ["Verileri depolamak", "Ses seviyesini artırmak", "Ekranı aydınlatmak", "İnternet bağlantısı kurmak"],
         "a": 0,
-        "e": "Ekran, yazıları, resimleri ve videoları gösterir."
-    },
+        "e": "SSD, dosyaları ve programları kalıcı olarak depolar."
+    }
+]
 
 PAGE = """
 <!DOCTYPE html>
@@ -110,7 +86,7 @@ button {
 <body>
 <div class="panel">
     <h1>💻 Gökay Sunum Asistanı</h1>
-    <p class="subtitle">Bilgisayar inovasyonları ve hafif bilgisayarlar bilgi yarışması</p>
+    <p class="subtitle">Temel bilgisayar donanımı bilgi yarışması</p>
 
     <section id="start">
         <h2>Hazır mısın?</h2>
